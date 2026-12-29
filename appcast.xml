@@ -4,24 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>H-Dial</title>
         <item>
-            <title>0.1.1</title>
-            <pubDate>Mon, 28 Dec 2026 12:44:28 +0900</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <title>0.1.2</title>
+            <pubDate>Tue, 29 Dec 2026 12:52:06 +0900</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[H-Dial 0.1.1 (9)
+            <description sparkle:format="plain-text"><![CDATA[H-Dial 0.1.2 (10)
 
-• 대시보드 4종과 고정 오더의 상세 말풍선이 내용에 맞춰 커지고 줄어듭니다.
-• 조회 대상이 없거나 목록이 짧을 때 위아래 빈 공간을 줄였습니다.
-• 긴 목록과 비고는 화면 안에서 스크롤할 수 있습니다.
+• ‘항상 위로 표시’를 끄면 다른 창에 가려진 다이얼 위에서 말풍선이 뜨지 않습니다.
+• 환경설정 → 컨트롤러 → 모양에서 배경, 중앙 글자, 일반 글자, 강조 글자, 베젤, 눈금 색상을 테마별로 지정할 수 있습니다.
+• ‘테마 기본 색상 복원’은 현재 테마의 색상만 되돌립니다. 업무 상태 LED는 기존 색상 기준을 유지합니다.
 
-업데이트 후 기기 인증 갱신 안내가 나타나면 기기 재등록을 선택하세요. 관리자가 새 공개키를 승인한 뒤 환경설정 → 일반에서 적용을 누르면 됩니다.
+업데이트 후 기기 인증 갱신 안내가 나타날 때만 기기 재등록을 선택하세요. 관리자가 새 공개키를 승인하면 환경설정 → 일반에서 적용을 누르세요.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/H-Dial-Releases/releases/download/v0.1.1/H-Dial-0.1.1-9.zip" length="2505940" type="application/octet-stream" sparkle:edSignature="mm/jq7er30vPTrR4mEI7H2Gzi54Ie8mVI4gz7DBXuM7amCfcVZlm6xgS8Cqt1NwFP+/rqMLtIKkcyR4p3AAsAQ=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/H-Dial-Releases/releases/download/v0.1.2/H-Dial-0.1.2-10.zip" length="2518549" type="application/octet-stream" sparkle:edSignature="bYAJNal5Cmc7Gl64aj4C82aqBmoxd9FOGTw2Vi+aLPu1Eh99EPJyAmFFTIUgPTpPgwyxAXqhPBFXFd9vZpnADg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: KL3yi0XMpdqrehdbNqbj1cFRZ2BP7X4fI9t1Q8Me2Ovi0NX/WOIZlNq+JqleIbVgYbtfsjDVmlChBq8uX2hMDA==
-length: 1701
+edSignature: JNo13e+C1bqocJqQp17CYOpt0FjFbQV1tbA9RXaXA8R6xV/dxXnNnJ8FkfpuaEQ4bdLeezBhAq31/SCrStejBw==
+length: 1861
 -->
